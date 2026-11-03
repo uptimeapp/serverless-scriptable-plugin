@@ -37,7 +37,7 @@
     "eslint-plugin-import": "2.18.2",
     "mocha": "6.2.0",
     "nyc": "14.1.1",
-    "semantic-release": "15.13.24",
+    "semantic-release": "25.0.8",
     "tmp": "0.1.0"
   },
   "dependencies": {
